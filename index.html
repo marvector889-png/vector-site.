@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>m.a.rvector | وکتور — دنیای موزیک، ویدیو و ابزارهای هوش مصنوعی</title>
+  <meta name="description" content="پایگاه تخصصی وکتور (m.a.rvector) — دنیای موزیک‌های میکس و مستر شده، ویدیوهای تدوین‌خورده، پروژه‌های Cubase و ابزارهای هوش مصنوعی.">
+  <meta property="og:title" content="m.a.rvector | وکتور — دنیای موزیک، ویدیو و ابزارهای هوش مصنوعی">
+  <meta property="og:description" content="cubase، ابزارهای هوش مصنوعی و گجت‌های کاربردی را یکجا پیدا کن. مجموعه‌ای اختصاصی از موزیک‌های میکس و مستر شده و فایل‌های آماده.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Subtle Ambient Aurora Background Layer -->
+    <div class="aurora-layer" aria-hidden="true">
+      <div class="aurora-blob aurora-blob-1"></div>
+      <div class="aurora-blob aurora-blob-2"></div>
+      <div class="aurora-blob aurora-blob-3"></div>
+    </div>
+
+    <!-- 1. Floating Glassmorphic Navigation Bar -->
+    <header class="site-header">
+      <nav aria-label="ناوبری اصلی" class="nav-glass">
+        <div class="nav-row">
+          <!-- Brand Logo -->
+          <a href="./index.html" class="brand-lockup">
+            <div class="brand-icon">
+              <span class="material-symbols-outlined icon-lg" aria-hidden="true">graphic_eq</span>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name">m.a.r vector</span>
+              <span class="brand-sub">استودیو وکتور</span>
+            </div>
+          </a>
+
+          <!-- Desktop Menu Links -->
+          <ul class="nav-links">
+            <li><a href="./index.html" class="nav-link active" aria-current="page">خانه</a></li>
+            <li><a href="./products.html?category=music" class="nav-link">موزیک ها</a></li>
+            <li><a href="./products.html?category=video" class="nav-link">ویدیو ها</a></li>
+            <li><a href="./products.html" class="nav-link">دسته‌بندی‌ها</a></li>
+            <li><a href="./about.html" class="nav-link">درباره ما</a></li>
+            <li><a href="./contact.html" class="nav-link">پشتیبانی</a></li>
+          </ul>
+
+          <!-- Desktop CTA + Bundle + Mobile Toggle -->
+          <div class="nav-actions">
+            <button type="button" class="bundle-trigger" data-open-bundle aria-label="باز کردن لیست دریافت یکجا" title="لیست دریافت یکجا">
+              <span class="material-symbols-outlined icon-md" aria-hidden="true">folder_zip</span>
+              <span class="bundle-count is-empty" data-bundle-count>0</span>
+            </button>
+
+            <a href="https://t.me/abdollwahab" target="_blank" rel="noopener noreferrer" class="nav-cta-mobile" aria-label="دریافت فایل ها" title="دریافت فایل ها">
+              <span class="material-symbols-outlined icon-md" aria-hidden="true">download</span>
+            </a>
+
+            <a href="https://t.me/abdollwahab" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta-desktop">
+              <span class="material-symbols-outlined icon-md" aria-hidden="true">download</span>
+              <span>دریافت فایل ها</span>
+            </a>
+
+            <button id="mobile-menu-btn" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobile-menu-drawer" class="mobile-menu-btn">
+              <span class="material-symbols-outlined icon-lg" aria-hidden="true">menu</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu-drawer" class="mobile-drawer">
+          <a href="./index.html" class="mobile-link active">خانه</a>
+          <a href="./products.html?category=music" class="mobile-link">موزیک ها</a>
+          <a href="./products.html?category=video" class="mobile-link">ویدیو ها</a>
+          <a href="./products.html" class="mobile-link">دسته‌بندی‌ها</a>
+          <a href="./about.html" class="mobile-link">درباره ما</a>
+          <a href="./contact.html" class="mobile-link">پشتیبانی</a>
+          <a href="https://t.me/abdollwahab" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" style="margin-top:6px;">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">download</span>
+            <span>دریافت فایل ها</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- 2. Hero Section -->
+      <section class="container section-hero">
+        <div class="hero-grid">
+          <!-- Hero Copy -->
+          <div class="hero-copy">
+            <div class="studio-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span class="font-mono text-cyan ltr">m.a.rvector • STUDIO EDITION</span>
+            </div>
+
+            <h1 class="hero-title">
+              دنیای <span class="text-cyan">وکتور</span>
+            </h1>
+
+            <p class="hero-desc text-pretty">
+              cubase، ابزارهای هوش مصنوعی و گجت‌های کاربردی را یکجا پیدا کن. مجموعه‌ای اختصاصی از موزیک‌های میکس و مستر شده، تدوین‌های سینمایی و فایل‌های آماده برای خالقان محتوا.
+            </p>
+
+            <div class="hero-actions">
+              <a href="./products.html" class="btn btn-primary">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">play_circle</span>
+                <span>مشاهده موزیک و ویدیو ها</span>
+              </a>
+
+              <a href="https://t.me/abdollwahab" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <span class="material-symbols-outlined icon-md text-magenta" aria-hidden="true">folder_zip</span>
+                <span>دریافت اهنگ ها و فیلم ها</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Visual Showcase -->
+          <div class="hero-visual">
+            <div class="hero-glow" aria-hidden="true"></div>
+
+            <div class="showcase-frame">
+              <div class="showcase-media">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrBzq_mP4DgqusiabVXcVgjWCantu7O7-ckgjPHXGEOLqIv_kkIO80n1SVnt-6N_rKGPZ0Pcb-SJJutxZ4zxERhwhZJZwu5VfZNtnqHF-KaSeH4P2itn6eVNBMFl02Oj0irtZhmDwjn-q283Yk27h0nnhNaz0znV6roY6VUBpRxA1z07hLfh9ZO8v1qgLVHc0qjLx5X8w-Mz9eG1BczT7HAC4ASWHw1vWEpJxY9tkfa_WDxLZyrSIZqjiZQE9w"
+                  alt="صحنه استودیوی دیجیتال میکس، مسترینگ و تدوین m.a.rvector"
+                  referrerpolicy="no-referrer"
+                  onerror="vectorImgFallback(this, 'استودیو دیجیتال m.a.rvector')"
+                >
+                <div class="showcase-scrim" aria-hidden="true"></div>
+
+                <!-- Floating Studio Audio Card -->
+                <div class="floating-audio-card">
+                  <div class="audio-card-top">
+                    <div class="audio-card-meta">
+                      <span class="audio-icon-box">
+                        <span class="material-symbols-outlined icon-md" aria-hidden="true">tune</span>
+                      </span>
+                      <div>
+                        <p class="audio-title">Cubase Master Bus</p>
+                        <p class="font-mono text-cyan ltr" style="text-align:right;">24-bit • 96kHz</p>
+                      </div>
+                    </div>
+                    <span class="status-dot-success" aria-hidden="true"></span>
+                  </div>
+                  <!-- Equalizer Visual Bars -->
+                  <div class="eq-bars" aria-hidden="true">
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Bar inside Showcase -->
+              <div class="showcase-bottom">
+                <div class="showcase-bottom-left">
+                  <span class="material-symbols-outlined icon-md text-magenta" aria-hidden="true">auto_awesome</span>
+                  <span>پکیج ابزارهای AI و پریست‌های استودیویی</span>
+                </div>
+                <span class="font-mono text-muted ltr">v2.4 LIVE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Category Section -->
+      <section id="categories" class="container section">
+        <div class="section-header section-header-row">
+          <div>
+            <h2 class="section-title">دنبال چی می‌گردی؟</h2>
+            <p class="section-subtitle">دسته‌بندی تخصصی آثار صوتی، ویدیویی، ابزارهای هوشمند و آموزش‌های وکتور</p>
+          </div>
+        </div>
+
+        <div class="grid-4">
+          <!-- Category 1 -->
+          <a href="./products.html?category=music" class="category-card accent-cyan">
+            <div class="category-icon cyan">
+              <span class="material-symbols-outlined icon-xl" aria-hidden="true">movie_edit</span>
+            </div>
+            <div>
+              <h3 class="card-title-lg" style="margin-bottom:6px;">کار ها</h3>
+              <p class="card-body-sm">موزیک‌های مسترینگ‌شده، ویدیوهای تدوین‌خورده و پروژه‌های اختصاصی استودیو.</p>
+            </div>
+          </a>
+
+          <!-- Category 2 -->
+          <a href="./products.html?category=ai" class="category-card accent-magenta">
+            <div class="category-icon magenta">
+              <span class="material-symbols-outlined icon-xl" aria-hidden="true">psychology</span>
+            </div>
+            <div>
+              <h3 class="card-title-lg" style="margin-bottom:6px;">ابزارهای هوش مصنوعی</h3>
+              <p class="card-body-sm">پرامپت‌های مهندسی‌شده، دستیارهای تولید محتوا و ابزارهای افزایش بهره‌وری.</p>
+            </div>
+          </a>
+
+          <!-- Category 3 -->
+          <a href="./products.html?category=courses" class="category-card accent-cyan">
+            <div class="category-icon cobalt">
+              <span class="material-symbols-outlined icon-xl" aria-hidden="true">school</span>
+            </div>
+            <div>
+              <h3 class="card-title-lg" style="margin-bottom:6px;">فایل‌ها و آموزش‌ها</h3>
+              <p class="card-body-sm">فایل‌های پروژه Cubase، پریست‌های صداگذاری و آموزش‌های کاربردی.</p>
+            </div>
+          </a>
+
+          <!-- Category 4 -->
+          <a href="./products.html?category=renders" class="category-card accent-magenta">
+            <div class="category-icon violet">
+              <span class="material-symbols-outlined icon-xl" aria-hidden="true">photo_camera</span>
+            </div>
+            <div>
+              <h3 class="card-title-lg" style="margin-bottom:6px;">عکس‌ها و رندرهای اختصاصی</h3>
+              <p class="card-body-sm">تصاویر هنری، فریم‌های سینمایی و گرافیک‌های باکیفیت آماده استفاده.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. Featured Products Section -->
+      <section id="featured" class="container section">
+        <div class="section-header section-header-row">
+          <div>
+            <h2 class="section-title">بهترین کار ها</h2>
+            <p class="section-subtitle">گزیده‌ای از پرطرفدارترین موزیک‌ها، ویدیوها، ابزارهای هوش مصنوعی و آموزش‌های وکتور</p>
+          </div>
+          <a href="./products.html" class="section-link">
+            <span>مشاهده همه فایل‌ها</span>
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_back</span>
+          </a>
+        </div>
+
+        <div class="grid-3">
+          <!-- Card 1 -->
+          <article class="product-card accent-cyan">
+            <div>
+              <div class="product-thumb">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrDlfDXuAxI8XPO-fRkcKOjELQSsDvHLmokyIOwi0MXbDFGJGPS0ZgtjxDV81wW-Alg_9aK9WnTsFhdrX71LOXxEevE0tbHktUQNhIAXmT5QP4EmD5I6wP00e9xmaFZRCZq_kqmmUQovjVZnyDdgmE5vYlpuhxUUOs0eikmJdnZHLlR1dSmPQmcVFEA_cngDzChcYOIc0ZIFFmNBAiw-8YFVbaZQYGDQ40iGWcODLy7Avzmc5-6sugVMwVNpb7DM"
+                  alt="پکیج پرامپت حرفه‌ای"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="vectorImgFallback(this, 'پکیج پرامپت حرفه‌ای')"
+                >
+                <span class="card-tag cyan">هوش مصنوعی</span>
+              </div>
+              <div class="product-body">
+                <h3 class="card-title-lg">پکیج پرامپت حرفه‌ای</h3>
+                <p class="card-body-sm">پرامپت‌های دقیق برای تولید تصویر، موسیقی و ایده‌پردازی سینمایی.</p>
+              </div>
+            </div>
+            <footer class="product-footer">
+              <span class="product-type">
+                <span class="material-symbols-outlined icon-md text-cyan" aria-hidden="true">menu_book</span>
+                <span>اموزش</span>
+              </span>
+              <div class="product-actions">
+                <button type="button" class="icon-btn-add" data-add-bundle="prompt-pack" title="افزودن به لیست دریافت یکجا" aria-label="افزودن پکیج پرامپت حرفه‌ای به لیست">
+                  <span class="material-symbols-outlined icon-sm">add</span>
+                </button>
+                <button type="button" class="btn btn-surface btn-sm" data-view-product="prompt-pack">مشاهده</button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="product-card accent-magenta">
+            <div>
+              <div class="product-thumb">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrBFUcsQg2g-PAUADSbJnOrl39mtegjkeEn4fVah0alFJUpZ359lajI8R5QoblR36V9V3UTbzVwoauw1aN56-E5rbcp_9gfAXVdaUgdQnWFzNSM_hOFCLU6GBElqX04ypeUX_mlIIMFIN3I9RXjgK9-kphA-UKMy_WojkTKUU0tjciw9FczePHZKGqUk0iyWQaj6p6FBUDBtMzcFyBjmxTwn2J5ZNR71UT1Av6d8qdHGGyI2qfJlsKNpL133KJXYHBMBXGsf"
+                  alt="مجموعه قالب تولید محتوا"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="vectorImgFallback(this, 'مجموعه قالب تولید محتوا')"
+                >
+                <span class="card-tag magenta">فیلم و تدوین</span>
+              </div>
+              <div class="product-body">
+                <h3 class="card-title-lg">مجموعه قالب تولید محتوا</h3>
+                <p class="card-body-sm">قالب‌های آماده ریلز و ویدیوهای مدرن با ترنزیشن‌های سینمایی.</p>
+              </div>
+            </div>
+            <footer class="product-footer">
+              <span class="product-type">
+                <span class="material-symbols-outlined icon-md text-magenta" aria-hidden="true">menu_book</span>
+                <span>اموزش</span>
+              </span>
+              <div class="product-actions">
+                <button type="button" class="icon-btn-add" data-add-bundle="content-templates" title="افزودن به لیست دریافت یکجا" aria-label="افزودن مجموعه قالب تولید محتوا به لیست">
+                  <span class="material-symbols-outlined icon-sm">add</span>
+                </button>
+                <button type="button" class="btn btn-surface btn-sm" data-view-product="content-templates">مشاهده</button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="product-card accent-cyan">
+            <div>
+              <div class="product-thumb">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrDP-53FooDs6DTIl7iU8bi821IREnN4cpR5HxG7MleVxdBi8a-sb_ztZ3hsj79ZNfqNwx3OXTh1HBpUmPnas-e5R4PGmZCP0bbnmuhBfWwMfaLpfDOq0mjXy1ukXqDBJb59ksFPVC98dT_szFd-pQ2rCJBdGzM0Re_GEHM6K0B7Ejxfmfrc-kKTGZudojwB5Z4C2KMIqnBYAAXAt5kwIzPvpMx8U_2bbTfMUppe8INuUbl6Wkt1TOwYyzwp1w"
+                  alt="AI Productivity Toolkit"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="vectorImgFallback(this, 'AI Productivity Toolkit')"
+                >
+                <span class="card-tag cyan">ابزار هوشمند</span>
+              </div>
+              <div class="product-body">
+                <h3 class="card-title-lg font-brand ltr" style="text-align:right;">AI Productivity Toolkit</h3>
+                <p class="card-body-sm text-balance">مجموعه ابزارهای هوش مصنوعی برای سرعت‌بخشیدن به تدوین و صدا.</p>
+              </div>
+            </div>
+            <footer class="product-footer">
+              <span class="product-type">
+                <span class="material-symbols-outlined icon-md text-cyan" aria-hidden="true">menu_book</span>
+                <span>اموزش</span>
+              </span>
+              <div class="product-actions">
+                <button type="button" class="icon-btn-add" data-add-bundle="ai-productivity-toolkit" title="افزودن به لیست دریافت یکجا" aria-label="افزودن AI Productivity Toolkit به لیست">
+                  <span class="material-symbols-outlined icon-sm">add</span>
+                </button>
+                <button type="button" class="btn btn-surface btn-sm" data-view-product="ai-productivity-toolkit">مشاهده</button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="product-card accent-magenta">
+            <div>
+              <div class="product-thumb">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrCGJMgDny1qa8gdv6sDNVlCmI0z0gkiLQ3C7loREzLQkY5Ox8UxFSETTHKYL_EsnCMY7PAGGULvSyNEHWmgd6WW9krLeeyQzgIBwu2Zk7r-_xw6TRdtNt4HNmBeNpO0br3G6F7FqtzNkIsWyZdUF9X3oAkMFqIujg284vhvADsO0p24lFKNq54e5F6T6hf68_TUKszCTaou4WyAcrFY_n6yvTGW_SxQ7tOTfOgqK9xUBbggC04U5OpNq5yC"
+                  alt="دوره کاربردی هوش مصنوعی"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="vectorImgFallback(this, 'دوره کاربردی هوش مصنوعی')"
+                >
+                <span class="card-tag magenta">دوره اختصاصی</span>
+              </div>
+              <div class="product-body">
+                <h3 class="card-title-lg">دوره کاربردی هوش مصنوعی</h3>
+                <p class="card-body-sm">آموزش گام‌به‌گام ترکیب ابزارهای هوشمند در پروژه‌های واقعی.</p>
+              </div>
+            </div>
+            <footer class="product-footer">
+              <span class="product-type">
+                <span class="material-symbols-outlined icon-md text-magenta" aria-hidden="true">menu_book</span>
+                <span>اموزش</span>
+              </span>
+              <div class="product-actions">
+                <button type="button" class="icon-btn-add" data-add-bundle="ai-course" title="افزودن به لیست دریافت یکجا" aria-label="افزودن دوره کاربردی هوش مصنوعی به لیست">
+                  <span class="material-symbols-outlined icon-sm">add</span>
+                </button>
+                <button type="button" class="btn btn-surface btn-sm" data-view-product="ai-course">مشاهده</button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="product-card accent-cyan">
+            <div>
+              <div class="product-thumb">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrDFdPqjhfKT4EmFXqg9FQTLnH2yuEjGuL83INYq4dilOFesPIPZKV9E32hDwu4jlVxKTE3DIDPUrr-OPNf7V1ZxFrAEeIsWn4dWkob8KgRjiUOESPczAqbI5DYKcHcg56GznzbjkQtdBZJusL5qppzC4IugjZd7l8fca8shdEUAMSMqO3VCOiyONrqZ-wdQotNhtBlRbdgCfYcgK-onH7rkivpDp-vwpUkPihZK4OOF5eQOByifCXXfD-sC8D0gVg"
+                  alt="پروژه میکس و مستر Cubase"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="vectorImgFallback(this, 'پروژه میکس و مستر Cubase')"
+                >
+                <span class="card-tag cyan">موزیک</span>
+              </div>
+              <div class="product-body">
+                <h3 class="card-title-lg">پروژه میکس و مستر Cubase</h3>
+                <p class="card-body-sm">چینش استاندارد وکال و بیت با پریست‌های آماده استودیویی.</p>
+              </div>
+            </div>
+            <footer class="product-footer">
+              <span class="product-type">
+                <span class="material-symbols-outlined icon-md text-cyan" aria-hidden="true">menu_book</span>
+                <span>اموزش</span>
+              </span>
+              <div class="product-actions">
+                <button type="button" class="icon-btn-add" data-add-bundle="cubase-mix-master" title="افزودن به لیست دریافت یکجا" aria-label="افزودن پروژه میکس و مستر Cubase به لیست">
+                  <span class="material-symbols-outlined icon-sm">add</span>
+                </button>
+                <button type="button" class="btn btn-surface btn-sm" data-view-product="cubase-mix-master">مشاهده</button>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="product-card accent-magenta">
+            <div>
+              <div class="product-thumb">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrBayq71aUP7eK7Cn_2i2RdW4_AqsvYSp5IVQp3048sUqIYAeINT9vKSrLWg9AmwgRRCCnQMzBC_uRMl9hDfFjDn5A1n549ZYkhjyJCVmuKH_ljz_JoxuWcFYOdOSZwVbhi7OSRrMSRMfvrlm3Lg_AmxlJQa8XBWGvPtOzzADs7zBRZgI5D5eyMpg7vuKv7qhPlGiYBZUajfHi2CLE0PWSMfj4tjEJSF0HhKGJx6YzS8CjJpZm94cV05-N9ouA"
+                  alt="پک اصلاح رنگ سینمایی"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="vectorImgFallback(this, 'پک اصلاح رنگ سینمایی')"
+                >
+                <span class="card-tag magenta">فیلم</span>
+              </div>
+              <div class="product-body">
+                <h3 class="card-title-lg">پک اصلاح رنگ سینمایی</h3>
+                <p class="card-body-sm">لات‌ها و تنظیمات نوری اختصاصی برای خروجی‌های 4K و تدوین حرفه‌ای.</p>
+              </div>
+            </div>
+            <footer class="product-footer">
+              <span class="product-type">
+                <span class="material-symbols-outlined icon-md text-magenta" aria-hidden="true">menu_book</span>
+                <span>اموزش</span>
+              </span>
+              <div class="product-actions">
+                <button type="button" class="icon-btn-add" data-add-bundle="cinema-lut-pack" title="افزودن به لیست دریافت یکجا" aria-label="افزودن پک اصلاح رنگ سینمایی به لیست">
+                  <span class="material-symbols-outlined icon-sm">add</span>
+                </button>
+                <button type="button" class="btn btn-surface btn-sm" data-view-product="cinema-lut-pack">مشاهده</button>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Telegram Bot Section -->
+      <section id="telegram-bot" class="container section">
+        <div class="telegram-banner">
+          <div class="corner-aurora" aria-hidden="true"></div>
+
+          <div class="telegram-grid">
+            <!-- Text & CTA -->
+            <div class="hero-copy" style="gap:16px;">
+              <div class="pill-kicker">
+                <span class="material-symbols-outlined icon-sm" aria-hidden="true">bolt</span>
+                <span>اتصال مستقیم به تلگرام</span>
+              </div>
+
+              <h2 class="section-title">دریافت یکجا تمام فایل ها</h2>
+
+              <p class="hero-desc" style="font-size:17px;">
+                تمام فایل هارو یکجا تحویل بگیر. بدون معطلی و با یک کلیک، به آرشیو کامل موزیک‌ها، ویدیوها، پروژه‌های Cubase و ابزارهای هوش مصنوعی در کانال تلگرام و سایت وکتور دسترسی داشته باش.
+              </p>
+
+              <div class="hero-actions">
+                <a href="https://t.me/abdollwahab" target="_blank" rel="noopener noreferrer" class="btn btn-purple btn-lg">
+                  <span class="material-symbols-outlined icon-md" aria-hidden="true">send</span>
+                  <span>ورود به ربات کانال</span>
+                </a>
+                <button type="button" class="btn btn-secondary" data-open-bundle>
+                  <span class="material-symbols-outlined icon-md text-cyan" aria-hidden="true">checklist</span>
+                  <span>مشاهده لیست من</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Mobile / Telegram UI Mockup -->
+            <div class="phone-mockup-wrap">
+              <div class="phone-mockup">
+                <div class="phone-header">
+                  <div class="audio-card-meta">
+                    <div class="bot-avatar">
+                      <span class="material-symbols-outlined icon-md" aria-hidden="true">smart_toy</span>
+                    </div>
+                    <div>
+                      <p class="font-brand ltr" style="font-size:16px;line-height:1.2;text-align:right;">@abdollwahab</p>
+                      <p class="text-cyan" style="font-size:11px;font-weight:500;">ربات و کانال رسمی وکتور</p>
+                    </div>
+                  </div>
+                  <span class="online-pill">آنلاین</span>
+                </div>
+
+                <!-- Interactive Telegram File Delivery Cards -->
+                <div class="file-delivery-list">
+                  <button type="button" class="file-delivery-item" data-view-product="vector-mix-pack" style="width:100%;text-align:right;cursor:pointer;">
+                    <div class="audio-card-meta">
+                      <span class="file-icon-box cyan">
+                        <span class="material-symbols-outlined icon-md" aria-hidden="true">audio_file</span>
+                      </span>
+                      <div>
+                        <p class="font-brand ltr" style="font-size:14px;text-align:right;">Vector_Mix_Pack.zip</p>
+                        <p class="font-mono text-muted tabular-nums ltr" style="text-align:right;">420 MB • FLAC / WAV</p>
+                      </div>
+                    </div>
+                    <span class="material-symbols-outlined text-cyan" aria-hidden="true">download_done</span>
+                  </button>
+
+                  <button type="button" class="file-delivery-item" data-view-product="cinema-lut-pack" style="width:100%;text-align:right;cursor:pointer;">
+                    <div class="audio-card-meta">
+                      <span class="file-icon-box magenta">
+                        <span class="material-symbols-outlined icon-md" aria-hidden="true">video_file</span>
+                      </span>
+                      <div>
+                        <p class="font-brand ltr" style="font-size:14px;text-align:right;">Cinema_Edit_LUTs.cube</p>
+                        <p class="font-mono text-muted tabular-nums ltr" style="text-align:right;">185 MB • 4K READY</p>
+                      </div>
+                    </div>
+                    <span class="material-symbols-outlined text-magenta" aria-hidden="true">download_done</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Testimonials Section -->
+      <section class="container section">
+        <div class="section-header">
+          <h2 class="section-title">تجربه کاربران</h2>
+          <p class="section-subtitle">دیدگاه همراهان و همکاران استودیو وکتور</p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Testimonial 1 -->
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              «پروژه‌های آماده Cubase و پریست‌های مسترینگ وکتور سرعت کار استودیوی ما را دو برابر کرده و کیفیت صدا بی‌نقص است.»
+            </p>
+            <header class="testimonial-author">
+              <div class="author-info">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrCceNvi844RiFjKVaNdSnq0AKE91cGz_kRdlW_KPz8h96O7AseE1oTfk5Mc6xjweHH3UHUh5P99LC18lFazNj4uFelIpDu4zUHuhskb_JpPe4TBNJQNynDAZt5Ahk80fZriyRhaNuA6iOnV7JVkuR7Ej9oYcQL9cHtvw6KhcaSGFIjM6N8W700iB1Olbo0zmuGt-Z-1yZb6rku1anrHRsTZKCj6zXkzKXBA_eF3hP_SfctB"
+                  alt="آرش محمدی"
+                  class="avatar-img cyan"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="vectorImgFallback(this, 'آرش محمدی')"
+                >
+                <div>
+                  <h3 class="author-name">آرش محمدی</h3>
+                  <p class="author-role">صدابردار و آهنگساز</p>
+                </div>
+              </div>
+              <span class="font-mono text-cyan tabular-nums ltr">5.0 ★</span>
+            </header>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              «قالب‌های ویدیویی و پک‌های اصلاح رنگ دقیقاً همان حس مدرن و سینمایی را دارد که برای پروژه‌های تبلیغاتی نیاز داشتم.»
+            </p>
+            <header class="testimonial-author">
+              <div class="author-info">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrDHS3bs9LU0TBeGXVCVCWuusMtcLrtUnDsBZhjINBxaP7XJ2SdXAfocPwAGBzwRYG8ekjxlYF7zsmpF_1PZPHe6gAQvct-l0H9Ps-DP0zoQf-z7PQnwMyML27UKkM-BHCFfE__DM8pu4TqVt9bfLbcUa74mNALl9BXJpvdiKc81n0dx6uXGF7eWOxq5222o_HwBOKDat2Z_lP580n8bU3p8PNxXVW941cxLnuRcxx1VBulc"
+                  alt="سارا کریمی"
+                  class="avatar-img magenta"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="vectorImgFallback(this, 'سارا کریمی')"
+                >
+                <div>
+                  <h3 class="author-name">سارا کریمی</h3>
+                  <p class="author-role">تدوینگر و موشن‌گرافیک</p>
+                </div>
+              </div>
+              <span class="font-mono text-cyan tabular-nums ltr">5.0 ★</span>
+            </header>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="testimonial-card">
+            <p class="testimonial-quote">
+              «دریافت یکجای تمام فایل‌ها از طریق ربات و کانال تلگرام فوق‌العاده راحت است و پشتیبانی همیشه سریع پاسخ می‌دهد.»
+            </p>
+            <header class="testimonial-author">
+              <div class="author-info">
+                <img
+                  src="https://lh3.googleusercontent.com/aida/ALJJyrDwKHf_20fEkcTAdLoMepTsUQR3ysF2bvXNY-uJdtNyH_PkhIO3bZD0K-khKV2wl6jPjoevW4jYG3Y7aomiU-lmn3QaojqVFIB0wH-gRkGIo5nVdXNiL_m3JkRLcEAETrg0K9N_nlyRvBNX7DhIxc5xbZawiL66dCYuAYEBSxm8t1PcrBS6A3K80y_cCR0SXq-iUozfRWgO0P8A2ldHshe7L5WdTPcDtORNKmGQZAXrSJZ1"
+                  alt="کیانوش راد"
+                  class="avatar-img cyan"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="vectorImgFallback(this, 'کیانوش راد')"
+                >
+                <div>
+                  <h3 class="author-name">کیانوش راد</h3>
+                  <p class="author-role">تولیدکننده محتوا</p>
+                </div>
+              </div>
+              <span class="font-mono text-cyan tabular-nums ltr">4.9 ★</span>
+            </header>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. FAQ Section -->
+      <section id="faq" class="container-narrow section">
+        <div class="section-header section-header-center">
+          <h2 class="section-title">سوالی داری؟</h2>
+          <p class="section-subtitle text-balance">پاسخ پرسش‌های متداول درباره دریافت فایل‌ها و همکاری با وکتور</p>
+        </div>
+
+        <div class="faq-list">
+          <details open name="faq-group" class="faq-item">
+            <summary class="faq-summary">
+              <span>چطور فایل هارو تحویل بگیرم؟</span>
+              <span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="faq-content">
+              کافی است روی دکمه «ورود به ربات کانال» یا «دریافت فایل ها» کلیک کنید تا مستقیماً به کانال تلگرام وکتور هدایت شوید و تمام فایل‌های موسیقی، ویدیو و پکیج‌ها را یکجا دانلود کنید. همچنین می‌توانید از دکمه «+» روی هر کارت برای ساخت لیست دریافت یکجا استفاده کنید.
+            </div>
+          </details>
+
+          <details name="faq-group" class="faq-item">
+            <summary class="faq-summary">
+              <span>چطور کار های خود را در سایت شما منتشر کنم؟</span>
+              <span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="faq-content">
+              اثر موسیقی، ویدیو یا پروژه خود را از طریق <a href="./contact.html?type=submit" class="text-cyan" style="text-decoration:underline;">فرم ارسال اثر</a> یا لینک کانال تلگرام برای ما ارسال کنید. پس از بررسی کیفیت فنی، کار شما با نام خودتان در کوتاه‌ترین زمان در سایت و کانال منتشر می‌شود.
+            </div>
+          </details>
+
+          <details name="faq-group" class="faq-item">
+            <summary class="faq-summary">
+              <span>چطور با پشتیبانی در ارتباط باشم؟</span>
+              <span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="faq-content">
+              ارتباط مستقیم با پشتیبانی از طریق آیدی <span class="font-mono text-cyan ltr">@abdollwahab</span> در تلگرام یا صفحه <a href="./contact.html" class="text-cyan" style="text-decoration:underline;">پشتیبانی و تماس</a> انجام می‌شود و تمام سوالات شما در کمترین زمان پاسخ داده خواهد شد.
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. Final CTA Section -->
+      <section class="container section">
+        <div class="final-cta-box">
+          <div class="final-cta-glow" aria-hidden="true"></div>
+          <div class="final-cta-inner">
+            <h2 class="section-title">آماده‌ای کارتو بزاریم توی سایت؟</h2>
+            <p class="hero-desc text-pretty" style="text-align:center;">
+              کار مورد نظرت رو برامون بفرست و در کم ترین زمان در سایت منتشر میشه.
+            </p>
+            <div class="hero-actions" style="justify-content:center;margin-top:8px;">
+              <a href="https://t.me/abdollwahab" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">send</span>
+                <span>رفتن به سایت و مشاهده کانال</span>
+              </a>
+              <a href="./contact.html?type=submit" class="btn btn-secondary">
+                <span class="material-symbols-outlined icon-md text-magenta" aria-hidden="true">upload_file</span>
+                <span>فرم ارسال اثر</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 9. Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-grid">
+          <!-- Brand Info -->
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <a href="./index.html" class="brand-lockup">
+              <div class="brand-icon" style="width:36px;height:36px;border-radius:10px;">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">graphic_eq</span>
+              </div>
+              <span class="brand-name">m.a.rvector</span>
+            </a>
+            <p class="footer-brand-desc text-pretty">
+              پایگاه تخصصی وکتور (m.a.rvector) برای ارائه موزیک‌های میکس و مستر شده، ویدیوهای تدوین‌خورده، عکس‌های اختصاصی و ابزارهای هوش مصنوعی.
+            </p>
+          </div>
+
+          <!-- Important Links -->
+          <div>
+            <h3 class="footer-heading">دسترسی سریع</h3>
+            <ul class="footer-links-grid">
+              <li><a href="./products.html" class="footer-link">کار ها و فایل‌ها</a></li>
+              <li><a href="./about.html" class="footer-link">درباره ما</a></li>
+              <li><a href="./contact.html" class="footer-link">پشتیبانی</a></li>
+              <li><a href="./contact.html#rules" class="footer-link">قوانین</a></li>
+              <li><a href="./index.html#faq" class="footer-link">سوالات متداول</a></li>
+              <li><a href="./contact.html?type=submit" class="footer-link">ارسال اثر</a></li>
+            </ul>
+          </div>
+
+          <!-- Social Links -->
+          <div>
+            <h3 class="footer-heading">شبکه‌های اجتماعی</h3>
+            <div style="display:flex;flex-direction:column;gap:6px;">
+              <a href="https://t.me/abdollwahab" target="_blank" rel="noopener noreferrer" class="social-link cyan font-brand">
+                <span class="material-symbols-outlined icon-md text-cyan" aria-hidden="true">send</span>
+                <span class="ltr">Telegram (@abdollwahab)</span>
+              </a>
+              <a href="./products.html?category=video" class="social-link magenta font-brand">
+                <span class="material-symbols-outlined icon-md text-magenta" aria-hidden="true">smart_display</span>
+                <span class="ltr">YouTube Showcase</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>تمامی حقوق برای استودیو وکتور (m.a.rvector) محفوظ است.</p>
+          <span class="font-mono text-muted ltr">m.a.rvector • STUDIO EDITION</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
